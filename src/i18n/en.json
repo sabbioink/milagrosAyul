@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Milagros Ayul",
+    "subtitle": "BA in Audiovisual Communication",
+    "description": "Photography • Filmmaking • Community Management • Content Creation",
+    "cta": "View my work",
+    "cta_secondary": "Contact me"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Visual creator passionate about storytelling",
+    "description": "I'm Milagros Ayul, BA in Audiovisual Communication from Universidad de Palermo. I have experience in photography, video production, community management, and content creation for brands. My work combines aesthetic sensitivity with communication strategy to create pieces that connect with audiences. I have collaborated with brands and projects across real estate, events, dance, gastronomy, and sports, always bringing a fresh and professional perspective.",
+    "specialties_title": "Specialties",
+    "experience": "Experience",
+    "experience_items": [
+      {
+        "title": "Community Management & Content Creation",
+        "period": "2022 - Present",
+        "description": "Social media management and content production for brands and businesses."
+      },
+      {
+        "title": "Photography & Event Coverage",
+        "period": "2021 - Present",
+        "description": "Photographic and audiovisual coverage of social, corporate, and artistic events."
+      },
+      {
+        "title": "Audiovisual Production",
+        "period": "2023 - Present",
+        "description": "Video production and editing for brands, social media, and independent projects."
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Explore my work by category",
+    "view_project": "View project",
+    "all": "All",
+    "categories": {
+      "fotografia": "Photography",
+      "video": "Video / Filmmaking",
+      "eventos": "Events",
+      "redes": "Social Media",
+      "marcas": "Brands",
+      "edicion": "Video Editing"
+    },
+    "project_detail": {
+      "client": "Client",
+      "services": "Services",
+      "gallery": "Gallery",
+      "back": "← Back to portfolio"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Comprehensive audiovisual solutions for your brand or project",
+    "items": [
+      {
+        "title": "Photography",
+        "description": "Professional photoshoots for brands, products, portraits, and event coverage. Photography with an aesthetic and narrative eye."
+      },
+      {
+        "title": "Audiovisual Production",
+        "description": "Production of audiovisual pieces from concept to post-production. Reels, corporate videos, social media content."
+      },
+      {
+        "title": "Community Management",
+        "description": "Strategic social media management. Editorial calendar creation, content design, community interaction, and metrics analysis."
+      },
+      {
+        "title": "Content Creation",
+        "description": "Development of visual and written content for social media. Photography, video, copywriting, and design adapted to each platform."
+      },
+      {
+        "title": "Video & Photo Editing",
+        "description": "Professional video and photo editing with cutting-edge tools. Color grading, montage, effects, and sound."
+      },
+      {
+        "title": "Event Coverage",
+        "description": "Comprehensive coverage of social, corporate, and artistic events. Photography and video with express editing for social media."
+      }
+    ],
+    "cta": "Have a project in mind?",
+    "cta_button": "Let's talk"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's work together",
+    "description": "If you have a project, an idea, or just want to say hi, I'm just a message away.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending...",
+      "success": "Message sent successfully! I'll get back to you shortly.",
+      "error": "There was an error sending your message. Please try again.",
+      "placeholder_name": "Your name",
+      "placeholder_email": "you@email.com",
+      "placeholder_message": "Tell me about your project..."
+    },
+    "info": {
+      "email": "milagrosayulph@gmail.com",
+      "phone": "+54 11 5483-9614",
+      "instagram": "@miliayul_ph"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "made": "Designed and developed with",
+    "tagline": "BA in Audiovisual Communication — UP"
+  },
+  "not_found": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "cta": "Back to home"
+  }
+}

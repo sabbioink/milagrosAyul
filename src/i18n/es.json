@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "portfolio": "Portfolio",
+    "services": "Servicios",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "Milagros Ayul",
+    "subtitle": "Lic. en Comunicación Audiovisual",
+    "description": "Fotografía • Filmmaking • Community Management • Creación de Contenido",
+    "cta": "Ver mi trabajo",
+    "cta_secondary": "Contáctame"
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "subtitle": "Creativa visual apasionada por contar historias",
+    "description": "Soy Milagros Ayul, Licenciada en Comunicación Audiovisual egresada de la Universidad de Palermo. Tengo experiencia en fotografía, producción audiovisual, community management y creación de contenido para marcas. Mi trabajo combina sensibilidad estética con estrategia de comunicación para generar piezas que conectan con las audiencias. He colaborado con marcas y proyectos en diversos rubros como inmobiliarias, eventos, danza, gastronomía y deportes, aportando siempre una mirada fresca y profesional.",
+    "specialties_title": "Especialidades",
+    "experience": "Experiencia",
+    "experience_items": [
+      {
+        "title": "Community Management y Creación de Contenido",
+        "period": "2022 - Presente",
+        "description": "Gestión de redes sociales y producción de contenido para marcas y emprendimientos."
+      },
+      {
+        "title": "Fotografía y Cobertura de Eventos",
+        "period": "2021 - Presente",
+        "description": "Cobertura fotográfica y audiovisual de eventos sociales, corporativos y artísticos."
+      },
+      {
+        "title": "Producción Audiovisual",
+        "period": "2023 - Presente",
+        "description": "Producción y edición de video para marcas, redes sociales y proyectos independientes."
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Explorá mis trabajos por categoría",
+    "view_project": "Ver proyecto",
+    "all": "Todos",
+    "categories": {
+      "fotografia": "Fotografía",
+      "video": "Video / Filmmaking",
+      "eventos": "Eventos",
+      "redes": "Redes Sociales",
+      "marcas": "Marcas",
+      "edicion": "Edición de Video"
+    },
+    "project_detail": {
+      "client": "Cliente",
+      "services": "Servicios realizados",
+      "gallery": "Galería",
+      "back": "← Volver al portfolio"
+    }
+  },
+  "services": {
+    "title": "Servicios",
+    "subtitle": "Soluciones audiovisuales integrales para tu marca o proyecto",
+    "items": [
+      {
+        "title": "Fotografía",
+        "description": "Sesiones fotográficas profesionales para marcas, productos, retratos y cobertura de eventos. Fotografía con mirada estética y narrativa."
+      },
+      {
+        "title": "Producción Audiovisual",
+        "description": "Producción de piezas audiovisuales desde la conceptualización hasta la postproducción. Reels, videos corporativos, contenido para redes."
+      },
+      {
+        "title": "Community Management",
+        "description": "Gestión estratégica de redes sociales. Creación de calendario editorial, diseño de contenido, interacción con la comunidad y análisis de métricas."
+      },
+      {
+        "title": "Creación de Contenido",
+        "description": "Desarrollo de contenido visual y escrito para redes sociales. Fotografía, video, copywriting y diseño adaptado a cada plataforma."
+      },
+      {
+        "title": "Edición de Video y Foto",
+        "description": "Edición profesional de video y fotografía con herramientas de última generación. Color grading, montaje, efectos y sonido."
+      },
+      {
+        "title": "Cobertura de Eventos",
+        "description": "Cobertura integral de eventos sociales, corporativos y artísticos. Fotografía y video con edición express para redes sociales."
+      }
+    ],
+    "cta": "¿Tenés un proyecto en mente?",
+    "cta_button": "Hablemos"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Trabajemos juntos",
+    "description": "Si tenés un proyecto, idea o simplemente querés saludar, estoy a un mensaje de distancia.",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "message": "Mensaje",
+      "send": "Enviar mensaje",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado con éxito! Te responderé a la brevedad.",
+      "error": "Hubo un error al enviar el mensaje. Por favor intentá de nuevo.",
+      "placeholder_name": "Tu nombre",
+      "placeholder_email": "tu@email.com",
+      "placeholder_message": "Contame sobre tu proyecto..."
+    },
+    "info": {
+      "email": "milagrosayulph@gmail.com",
+      "phone": "+54 11 5483-9614",
+      "instagram": "@miliayul_ph"
+    }
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "made": "Diseñado y desarrollado con",
+    "tagline": "Lic. en Comunicación Audiovisual — UP"
+  },
+  "not_found": {
+    "title": "Página no encontrada",
+    "description": "La página que buscás no existe o fue movida.",
+    "cta": "Volver al inicio"
+  }
+}
