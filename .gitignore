@@ -26,5 +26,8 @@ dist-ssr
 # Media files (download from Drive, see README)
 public/img
 
+# Environment variables
+.env
+
 # Local Netlify folder
 .netlify
