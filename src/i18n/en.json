@@ -9,19 +9,19 @@
   "hero": {
     "title": "Milagros Ayul",
     "subtitle": "BA in Audiovisual Communication",
-    "description": "Photography • Filmmaking • Community Management • Content Creation",
+    "description": "Photography • Filmmaking • Manager • Content Creation",
     "cta": "View my work",
     "cta_secondary": "Contact me"
   },
   "about": {
     "title": "About Me",
     "subtitle": "Visual creator passionate about storytelling",
-    "description": "I'm Milagros Ayul, BA in Audiovisual Communication from Universidad de Palermo. I have experience in photography, video production, community management, and content creation for brands. My work combines aesthetic sensitivity with communication strategy to create pieces that connect with audiences. I have collaborated with brands and projects across real estate, events, dance, gastronomy, and sports, always bringing a fresh and professional perspective.",
+    "description": "I'm Milagros Ayul, BA in Audiovisual Communication from Universidad de Palermo. I have experience in photography, video production, manager, and content creation for brands. My work combines aesthetic sensitivity with communication strategy to create pieces that connect with audiences. I have collaborated with brands and projects across real estate, events, dance, gastronomy, and sports, always bringing a fresh and professional perspective.",
     "specialties_title": "Specialties",
     "experience": "Experience",
     "experience_items": [
       {
-        "title": "Community Management & Content Creation",
+        "title": "Manager & Content Creation",
         "period": "2022 - Present",
         "description": "Social media management and content production for brands and businesses."
       },
@@ -70,7 +70,7 @@
         "description": "Production of audiovisual pieces from concept to post-production. Reels, corporate videos, social media content."
       },
       {
-        "title": "Community Management",
+        "title": "Manager",
         "description": "Strategic social media management. Editorial calendar creation, content design, community interaction, and metrics analysis."
       },
       {

@@ -8,7 +8,7 @@ import { Camera, Video, Users, Edit3, Image, Smartphone } from 'lucide-react';
 const specialties = [
   { icon: Camera, label: 'Fotografía' },
   { icon: Video, label: 'Filmmaking' },
-  { icon: Users, label: 'Community Mgmt' },
+  { icon: Users, label: 'Manager' },
   { icon: Edit3, label: 'Edición' },
   { icon: Image, label: 'Contenido Visual' },
   { icon: Smartphone, label: 'Redes Sociales' },

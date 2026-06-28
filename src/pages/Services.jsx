@@ -33,7 +33,7 @@ export default function Services() {
         <title>Servicios — Milagros Ayul</title>
         <meta
           name="description"
-          content="Servicios de fotografía, producción audiovisual, community management, creación de contenido y edición de video."
+          content="Servicios de fotografía, producción audiovisual, manager, creación de contenido y edición de video."
         />
       </Helmet>
 

@@ -9,19 +9,19 @@
   "hero": {
     "title": "Milagros Ayul",
     "subtitle": "Lic. en Comunicación Audiovisual",
-    "description": "Fotografía • Filmmaking • Community Management • Creación de Contenido",
+    "description": "Fotografía • Filmmaking • Manager • Creación de Contenido",
     "cta": "Ver mi trabajo",
     "cta_secondary": "Contáctame"
   },
   "about": {
     "title": "Sobre Mí",
     "subtitle": "Creativa visual apasionada por contar historias",
-    "description": "Soy Milagros Ayul, Licenciada en Comunicación Audiovisual egresada de la Universidad de Palermo. Tengo experiencia en fotografía, producción audiovisual, community management y creación de contenido para marcas. Mi trabajo combina sensibilidad estética con estrategia de comunicación para generar piezas que conectan con las audiencias. He colaborado con marcas y proyectos en diversos rubros como inmobiliarias, eventos, danza, gastronomía y deportes, aportando siempre una mirada fresca y profesional.",
+    "description": "Soy Milagros Ayul, Licenciada en Comunicación Audiovisual egresada de la Universidad de Palermo. Tengo experiencia en fotografía, producción audiovisual, manager y creación de contenido para marcas. Mi trabajo combina sensibilidad estética con estrategia de comunicación para generar piezas que conectan con las audiencias. He colaborado con marcas y proyectos en diversos rubros como inmobiliarias, eventos, danza, gastronomía y deportes, aportando siempre una mirada fresca y profesional.",
     "specialties_title": "Especialidades",
     "experience": "Experiencia",
     "experience_items": [
       {
-        "title": "Community Management y Creación de Contenido",
+        "title": "Manager y Creación de Contenido",
         "period": "2022 - Presente",
         "description": "Gestión de redes sociales y producción de contenido para marcas y emprendimientos."
       },
@@ -70,7 +70,7 @@
         "description": "Producción de piezas audiovisuales desde la conceptualización hasta la postproducción. Reels, videos corporativos, contenido para redes."
       },
       {
-        "title": "Community Management",
+        "title": "Manager",
         "description": "Gestión estratégica de redes sociales. Creación de calendario editorial, diseño de contenido, interacción con la comunidad y análisis de métricas."
       },
       {

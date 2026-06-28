@@ -1,5 +1,21 @@
 export const projects = [
   {
+    id: 'new-york',
+    category: 'video_edicion',
+    client: 'New York',
+    clientHandle: null,
+    slug: 'new-york',
+    cover: '/img/new york/New york.mov',
+    thumbnail: null,
+    type: 'video',
+    services: ['Producci\u00f3n de video', 'Edici\u00f3n', 'Contenido para redes'],
+    description_es: 'Producci\u00f3n audiovisual realizada en Nueva York. Un video que captura la esencia vibrante de la ciudad a trav\u00e9s de tomas din\u00e1micas y una narrativa visual impactante. La m\u00fasica, el movimiento y la arquitectura se fusionan en esta pieza que refleja mi mirada como realizadora audiovisual.',
+    description_en: 'Audiovisual production shot in New York City. A video that captures the vibrant essence of the city through dynamic shots and impactful visual storytelling. Music, movement, and architecture merge in this piece reflecting my vision as an audiovisual creator.',
+    media: [
+      { src: '/img/new york/New york.mov', type: 'video' },
+    ],
+  },
+  {
     id: 'inmobiliaria',
     category: 'fotografia_video',
     client: "O'Reilly D\u00edaz Luzzi",

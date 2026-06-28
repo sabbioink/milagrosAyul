@@ -24,7 +24,7 @@ export default function Home() {
         <title>Milagros Ayul — Comunicadora Audiovisual</title>
         <meta
           name="description"
-          content="Portfolio profesional de Milagros Ayul, Lic. en Comunicación Audiovisual especializada en fotografía, filmmaking, community management y creación de contenido."
+          content="Portfolio profesional de Milagros Ayul, Lic. en Comunicación Audiovisual especializada en fotografía, filmmaking, manager y creación de contenido."
         />
         <meta property="og:title" content="Milagros Ayul — Lic. en Comunicación Audiovisual" />
         <meta

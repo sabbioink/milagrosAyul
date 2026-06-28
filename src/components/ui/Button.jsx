@@ -1,8 +1,10 @@
 import { forwardRef } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
 const MotionButton = motion.create('button');
-const MotionLink = motion.create('a');
+const InternalLink = motion.create(Link);
+const ExternalLink = motion.create('a');
 
 const variants = {
   primary:
@@ -20,17 +22,34 @@ const Button = forwardRef(function Button(
   const base = variants[variant] || variants.primary;
 
   if (href) {
+    const isExternal = href.startsWith('http');
+    if (isExternal) {
+      return (
+        <ExternalLink
+          ref={ref}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          whileHover={{ scale: 1.02 }}
+          whileTap={{ scale: 0.97 }}
+          className={`${base} ${className}`}
+          {...props}
+        >
+          {children}
+        </ExternalLink>
+      );
+    }
     return (
-      <MotionLink
+      <InternalLink
         ref={ref}
-        href={href}
+        to={href}
         whileHover={{ scale: 1.02 }}
         whileTap={{ scale: 0.97 }}
         className={`${base} ${className}`}
         {...props}
       >
         {children}
-      </MotionLink>
+      </InternalLink>
     );
   }
 
